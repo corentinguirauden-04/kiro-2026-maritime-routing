@@ -1,0 +1,47 @@
+# Bytecode and Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw competition data (excluded from redistribution, preserving folder structure)
+data/*
+!data/.gitkeep
+
+# Exports, logs, temporary files, and intermediate runs
+runs/
+submission/
+submissions/
+submissions/*.zip
+code_submission/
+*.zip
+*.log
+.tmp_*
+
+# Sensitive files, licenses, keys, and local AI agent configuration
+*.lic
+gurobi.lic
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.env
+.env.*
+AGENTS.md
+.agents/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

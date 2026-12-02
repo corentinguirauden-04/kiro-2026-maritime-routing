@@ -1,0 +1,13 @@
+# Calcul scientifique, graphes et analyse exploratoire
+numpy>=1.26
+scipy>=1.12
+pandas>=2.2
+matplotlib>=3.8
+networkx>=3.2
+
+# Accélération JIT pour évaluateur et recherche locale rapides
+numba>=0.59
+
+# Solveurs exacts (PLNE et Programmation par Contraintes)
+gurobipy>=11.0
+ortools>=9.9
